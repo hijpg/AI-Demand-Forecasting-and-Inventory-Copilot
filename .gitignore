@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# Logs
+*.log
+
+data/raw/
+data/processed/
+data/synthetic/
